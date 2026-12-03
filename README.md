@@ -1,5 +1,4 @@
 # VisualVerse
-VisualVerse – Advanced Interactive Image Gallery Website
 
 # VisualVerse – Advanced Interactive Image Gallery Website
 
