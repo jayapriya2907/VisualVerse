@@ -1,5 +1,3 @@
-# VisualVerse
-
 # VisualVerse – Advanced Interactive Image Gallery Website
 
 ## 1. Project Overview
