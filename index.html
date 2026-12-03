@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VisualVerse - Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2>VISUAL<span>VERSE</span></h2>
+        <a href="#gallery">Explore Gallery ↗</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="tag">THE ART OF VISUAL STORYTELLING</p>
+
+            <h1>
+                Every Picture<br>
+                Tells a <span>Story.</span>
+            </h1>
+
+            <p class="description">
+                Explore a collection of beautiful moments,
+                breathtaking landscapes and creative photography.
+            </p>
+
+            <a href="#gallery" class="explore-btn">
+                Explore Collection ↓
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="tag">OUR COLLECTION</p>
+                <h2>Explore Gallery</h2>
+            </div>
+
+            <p>Discover beauty in every frame.</p>
+
+        </div>
+
+        <!-- FILTER BUTTONS -->
+        <div class="filters">
+
+            <button class="active" data-filter="all">
+                All Photos
+            </button>
+
+            <button data-filter="nature">
+                Nature
+            </button>
+
+            <button data-filter="city">
+                City
+            </button>
+
+            <button data-filter="animal">
+                Wildlife
+            </button>
+
+            <button data-filter="travel">
+                Travel
+            </button>
+
+        </div>
+
+        <!-- IMAGE GALLERY -->
+        <div class="gallery">
+
+            <div class="card" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Mountain lake">
+                <div class="card-info">
+                    <span>01 / NATURE</span>
+                    <h3>Mountain Dreams</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="city">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="City skyline">
+                <div class="card-info">
+                    <span>02 / CITY</span>
+                    <h3>Urban Nights</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="animal">
+                <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=900" alt="Lion">
+                <div class="card-info">
+                    <span>03 / WILDLIFE</span>
+                    <h3>Wild Kingdom</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Travel landscape">
+                <div class="card-info">
+                    <span>04 / TRAVEL</span>
+                    <h3>Adventure World</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900" alt="Green forest">
+                <div class="card-info">
+                    <span>05 / NATURE</span>
+                    <h3>Green Forest</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="city">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900" alt="Architecture">
+                <div class="card-info">
+                    <span>06 / CITY</span>
+                    <h3>Modern Design</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="animal">
+                <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=900" alt="Colorful bird">
+                <div class="card-info">
+                    <span>07 / WILDLIFE</span>
+                    <h3>Colorful Wings</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Snow mountains">
+                <div class="card-info">
+                    <span>08 / TRAVEL</span>
+                    <h3>Snow Mountains</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=900" alt="Nature landscape">
+                <div class="card-info">
+                    <span>09 / NATURE</span>
+                    <h3>Nature Escape</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="city">
+                <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=900" alt="City at night">
+                <div class="card-info">
+                    <span>10 / CITY</span>
+                    <h3>City Glow</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="animal">
+                <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=900" alt="Panda">
+                <div class="card-info">
+                    <span>11 / WILDLIFE</span>
+                    <h3>Animal World</h3>
+                </div>
+            </div>
+
+            <div class="card" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Italian coastal village">
+                <div class="card-info">
+                    <span>12 / TRAVEL</span>
+                    <h3>Beautiful Journey</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close" id="close">&times;</button>
+
+        <button class="nav-btn prev" id="prev">
+            &#10094;
+        </button>
+
+        <div class="viewer">
+
+            <img id="viewer-img" src="" alt="Gallery preview">
+
+            <h3 id="viewer-title"></h3>
+
+            <p id="viewer-count"></p>
+
+        </div>
+
+        <button class="nav-btn next" id="next">
+            &#10095;
+        </button>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>VISUAL<span>VERSE </span></h2>
+
+        <p>Capturing moments, Creating memories.</p>
+
+        <p>
+            © 2026 VisualVerse |
+            Designed with HTML, CSS & JavaScript
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
